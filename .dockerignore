@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+data
+screens
+pdf_pages
+*.pdf
+scripts
+extract_pdf.py
+render_pdf.py
+.env*
+.git
