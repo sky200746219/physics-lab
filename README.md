@@ -113,40 +113,6 @@ pnpm start
 pnpm start
 ```
 
-### GitHub Pages
-
-项目已准备好 GitHub Actions 工作流，不需要再买服务器或配置域名。
-
-1. 在 GitHub 新建一个仓库，例如 `physics-lab`。
-2. 在项目目录初始化并推送：
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/你的用户名/physics-lab.git
-   git push -u origin main
-   ```
-
-3. 打开仓库的 **Settings → Pages**，把 **Build and deployment → Source** 设为 **GitHub Actions**。
-4. 推送后等待 Actions 完成，访问：
-
-   `https://你的用户名.github.io/physics-lab/`
-
-工作流会自动判断仓库名：
-
-- 如果仓库名是 `你的用户名.github.io`，站点部署在根路径 `https://你的用户名.github.io/`
-- 其他仓库名会自动设置 `NEXT_PUBLIC_BASE_PATH=/仓库名`，避免 CSS、JS 和链接 404
-
-注意：免费 GitHub Pages 面向公开仓库；如果仓库是私有的，需要确认当前 GitHub 套餐是否包含 Pages。
-
-如果只想先快速测试，本地运行：
-
-```bash
-pnpm start
-```
-
 ### Docker
 
 ```bash
